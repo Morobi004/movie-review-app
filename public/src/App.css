@@ -1,0 +1,195 @@
+/* Global Styles */
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.navbar-custom {
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 15px 0;
+}
+
+/* Dashboard Specific Styles */
+.dashboard-container {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 25px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.hero-search-section {
+  padding: 60px 0 40px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  margin: -40px -40px 40px -40px;
+  color: white;
+}
+
+.gradient-text {
+  background: linear-gradient(45deg, #fff, #ffd700);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+.search-form {
+  max-width: 600px;
+}
+
+.search-input {
+  border: none;
+  border-radius: 50px 0 0 50px;
+  padding: 15px 25px;
+  font-size: 1.1rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.search-input:focus {
+  box-shadow: 0 5px 20px rgba(106, 17, 203, 0.3);
+  border-color: #667eea;
+}
+
+.search-btn {
+  border-radius: 0 50px 50px 0;
+  padding: 15px 30px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff6b6b, #ff8e8e);
+  border: none;
+  box-shadow: 0 5px 15px rgba(255, 107, 107, 0.3);
+}
+
+.search-btn:hover {
+  background: linear-gradient(135deg, #ff8e8e, #ff6b6b);
+}
+
+/* Movie Cards - REMOVED ALL HOVER ANIMATIONS */
+.movie-card {
+  border: none;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* REMOVED: .movie-card:hover */
+/* REMOVED: transform and transition properties */
+
+.movie-image {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+}
+
+.btn-primary-custom {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  border: none;
+  border-radius: 10px;
+  padding: 12px 24px;
+  font-weight: 600;
+}
+
+.btn-primary-custom:hover {
+  background: linear-gradient(135deg, #764ba2, #667eea);
+}
+
+/* Stats Section */
+.stats-section {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.stat-item {
+  padding: 20px;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 5px;
+}
+
+.stat-label {
+  color: #666;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Movies Grid Section */
+.movies-grid-section {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.section-title {
+  color: #2d3436;
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.empty-state {
+  padding: 60px 20px;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  opacity: 0.5;
+}
+
+/* Review Styles */
+.review-form-container {
+  border: 2px dashed #dee2e6;
+}
+
+.review-card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* REMOVED: .review-card:hover */
+
+.rating-stars {
+  font-size: 1.2rem;
+}
+
+/* Images Section */
+.images-section {
+  border: 2px solid #e9ecef;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dashboard-container {
+    margin: 10px;
+    padding: 20px;
+    border-radius: 15px;
+  }
+  
+  .hero-search-section {
+    margin: -20px -20px 30px -20px;
+    padding: 40px 20px;
+  }
+  
+  .search-input, .search-btn {
+    padding: 12px 20px;
+  }
+  
+  .stat-number {
+    font-size: 2rem;
+  }
+  
+  .movie-image {
+    height: 250px;
+  }
+}
